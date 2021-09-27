@@ -1,8 +1,7 @@
 Welcome to the profile wiki!
 
-* Create a company handbook to answer questions at scale, especially helpful for new hires.
+An Handbook to answer questions at scale, especially helpful for new hires.
 
-# Team
 ### * A Brief History 
 ### * Mission, Visions & Values
 ### * Team Directory
@@ -17,7 +16,6 @@ Welcome to the profile wiki!
 ***
 
 # Resources
-
 * ### Our Projects
 * ### Terms of Service
 * ### Data Privacy & Protection

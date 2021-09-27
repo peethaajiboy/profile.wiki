@@ -1,3 +1,1 @@
-* Visualize your product roadmap
-* Write feature specs
-* Cross-functional collaboration
+Visualize the product roadmap and write feature specs
